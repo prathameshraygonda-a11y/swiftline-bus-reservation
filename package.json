@@ -1,0 +1,9 @@
+{
+  "name": "swiftline-bus-reservation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix backend install --omit=dev",
+    "start": "node backend/src/server.js"
+  }
+}
